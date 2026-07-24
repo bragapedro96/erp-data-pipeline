@@ -1,0 +1,19 @@
+{
+  "erp_source_path": "D:\\CAMINHO\\PARA\\PASTA_ERP",
+  "staging_path": "D:\\Frutobom\\EMPRESA_STAGING",
+  "csv_output_path": "D:\\Frutobom\\EMPRESA_CSV_FILES",
+  "logs_path": "D:\\Frutobom\\logs",
+  "credentials_path": "D:\\Frutobom\\credenciais\\service_account.json",
+  "python_exe": "python",
+  "gcp_project_id": "seu-projeto-gcp",
+  "gcp_dataset_id": "seu_dataset",
+  "heartbeat_url": "",
+  "smtp": {
+    "server": "",
+    "port": 587,
+    "from": "",
+    "to": "",
+    "user": "",
+    "password": ""
+  }
+}

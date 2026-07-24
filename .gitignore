@@ -1,0 +1,28 @@
+# Configuracao local com dados sensiveis -- NUNCA commitar
+config.json
+
+# Credenciais do GCP
+credenciais/
+*.json.key
+service_account*.json
+
+# Dados do ERP e artefatos gerados pelo pipeline (efemeros, nunca versionar)
+EMPRESA_STAGING/
+EMPRESA_CSV_FILES/
+*.db
+*.csv
+
+# Logs de execucao
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Ambiente / IDE
+.vscode/
+.idea/
+.DS_Store
